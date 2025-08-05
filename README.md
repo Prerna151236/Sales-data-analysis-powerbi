@@ -1,2 +1,11 @@
-# Sales-data-analysis-powerbi
-Power BI dashboard project to analyze and visualize sales performance across time, regions, and product categories.
+Power BI
+
+This Product Data Analysis Dashboard is developed using Power BI to explore and visualize key insights from a product sales dataset. The main objective of this project is to transform raw data into meaningful, interactive visuals that help users understand product performance, category distribution, and sales trends. This dashboard is ideal for business analysts, decision-makers, or learners aiming to understand how data can be used to drive product strategy and improve business outcomes.
+
+The dashboard highlights critical KPIs including Total Sales (24K), Total Orders (71), Unique Products (27), Average Order Quantity (2.49), Average Price per Unit (255.14), and Count of Categories (5). These indicators offer a quick snapshot of overall business performance. Users can easily filter the data by Product, Category, and Year to drill down into specific areas of interest.
+
+Visual elements include a bar chart showcasing total sales by category—revealing Electronics as the top-performing category—alongside a pie chart that illustrates the proportional sales contribution of each category. A time-series line chart tracks daily sales performance, providing insight into seasonal or monthly trends. Additionally, a detailed table at the bottom displays product-level data such as total sales, quantity sold, and number of category appearances, allowing for deeper analysis of individual product performance.
+
+The dataset used in this project contains product names, categories, sales quantities, unit prices, order dates, and other relevant attributes. Data transformation and cleaning were performed using Power Query Editor, while DAX (Data Analysis Expressions) was utilized to calculate measures and KPIs. The dashboard design focuses on simplicity and clarity, making it accessible for both technical and non-technical users.
+
+This project demonstrates the capability of Power BI to turn complex datasets into actionable insights. It serves as a strong example of how businesses can use data visualization to monitor performance, identify growth opportunities, and support strategic decisions. Whether you're exploring data analytics, improving reporting workflows, or building dashboards for stakeholders, this project offers a practical foundation for product-focused data analysis.
